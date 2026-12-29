@@ -26,7 +26,7 @@ Tier 2: High-Speed Engine Telemetry Node (STM32H743 Platform Reuse)
 
 | 31-Node Heterogeneous CAN Bus & Control Panel Architecture |
 | :---: |
-| <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/architecture/can-network-architecture.png" width="840" alt="31-Node CAN Bus Architecture"> |
+| <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/architecture/can-network-architecture.png" width="840" alt="31-Node CAN Bus Architecture"> |
 | *Two-tier CAN network: 30 uniform `STM32F103` nodes (1 Master + 29 Slaves) + 1 high-speed `STM32H743` engine telemetry node* |
 
 
@@ -49,7 +49,7 @@ Tier 2: High-Speed Engine Telemetry Node (STM32H743 Platform Reuse)
 
 | Control Panel Front Chassis (In Progress) | Stacked `STM32F103` Nodes (5 Roles Tested) | `STM32H743` Telemetry Carrier Variant |
 | :---: | :---: | :---: |
-| <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/hardware/control-panel-enclosure.JPG" width="330" alt="Control Panel Enclosure"> | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/hardware/stm32f103-node-stack.JPG" width="185" alt="Stacked STM32F103 CAN Nodes"> | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/hardware/stm32h743-carrier-variant.JPG" width="330" alt="STM32H743 Carrier Board Variant"> |
+| <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/hardware/control-panel-enclosure.JPG" width="330" alt="Control Panel Enclosure"> | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/hardware/stm32f103-node-stack.JPG" width="185" alt="Stacked STM32F103 CAN Nodes"> | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/hardware/stm32h743-carrier-variant.JPG" width="330" alt="STM32H743 Carrier Board Variant"> |
 | *16× 7-segment display slots, dual throttle sliders, battery bar-graph & switch cutouts* | *5 verified `STM32F103` boards on shared CAN bus with relays, 7-seg & RS232 link* | *Custom BOM population on `STM32H743` platform with onboard `MAX3232` & industrial I/O* |
 
 
